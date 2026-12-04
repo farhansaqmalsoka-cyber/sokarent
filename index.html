@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0071e3">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="SokaRent">
+    <title>SokaRent - Aplikasi Sewa iPhone</title>
+    <link id="pwa-manifest" rel="manifest">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+        body {
+            background-color: #f5f5f7;
+            color: #1d1d1f;
+            line-height: 1.6;
+        }
+        header {
+            background-color: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(10px);
+            padding: 0.9rem 5%;
+            position: sticky;
+            top: 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #e5e5ea;
+            z-index: 100;
+            gap: 0.75rem;
+            flex-wrap: wrap;
+        }
+        .logo {
+            font-size: 1.4rem;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+        .logo span {
+            color: #0071e3;
+        }
+        .header-right {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+        nav a {
+            text-decoration: none;
+            color: #1d1d1f;
+            font-size: 0.92rem;
+            font-weight: 500;
+        }
+        .btn-install {
+            background-color: #1d1d1f;
+            color: #ffffff;
+            padding: 0.45rem 0.95rem;
+            border-radius: 980px;
+            border: none;
+            font-size: 0.82rem;
+            font-weight: 600;
+            cursor: pointer;
+        }
+        .btn-install:hover {
+            background-color: #3a3a3c;
+        }
+        .hero {
+            text-align: center;
+            padding: 3.5rem 5% 2.5rem;
+            background: linear-gradient(180deg, #ffffff 0%, #f5f5f7 100%);
+        }
+        .app-pill {
+            display: inline-block;
+            background: #e8f2ff;
+            color: #0071e3;
+            font-size: 0.8rem;
+            font-weight: 600;
+            padding: 0.3rem 0.8rem;
+            border-radius: 980px;
+            margin-bottom: 0.8rem;
+        }
+        .hero h1 {
+            font-size: 2.3rem;
+            font-weight: 700;
+            margin-bottom: 0.8rem;
+            letter-spacing: -1px;
+        }
+        .hero p {
+            font-size: 1.05rem;
+            color: #6e6e73;
+            max-width: 600px;
+            margin: 0 auto 1.6rem;
+        }
+        .btn-primary {
+            background-color: #0071e3;
+            color: white;
+            padding: 0.8rem 1.8rem;
+            border-radius: 980px;
+            text-decoration: none;
+            font-weight: 500;
+            display: inline-block;
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: background 0.2s;
+        }
+        .btn-primary:hover {
+            background-color: #0077ed;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 1.8rem 5%;
+        }
+        .section-title {
+            text-align: center;
+            font-size: 1.7rem;
+            margin-bottom: 1.8rem;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1.5rem;
+        }
+        .card {
+            background: white;
+            border-radius: 18px;
+            padding: 1.8rem;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.2s;
+        }
+        .card:hover {
+            transform: translateY(-4px);
+        }
+        .badge {
+            background: #e8f2ff;
+            color: #0071e3;
+            font-size: 0.75rem;
+            font-weight: 600;
+            padding: 0.3rem 0.7rem;
+            border-radius: 6px;
+            align-self: flex-start;
+            margin-bottom: 0.8rem;
+        }
+        .card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 0.4rem;
+        }
+        .specs {
+            color: #6e6e73;
+            font-size: 0.9rem;
+            margin-bottom: 1.2rem;
+        }
+        .price {
+            font-size: 1.4rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+        .price span {
+            font-size: 0.85rem;
+            font-weight: 400;
+            color: #6e6e73;
+        }
+        .booking-box {
+            background: white;
+            border-radius: 18px;
+            padding: 2rem;
+            max-width: 550px;
+            margin: 1.5rem auto;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.05);
+        }
+        .form-group {
+            margin-bottom: 1.2rem;
+        }
+        .form-group label {
+            display: block;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 0.4rem;
+        }
+        .form-group input, .form-group select {
+            width: 100%;
+            padding: 0.75rem;
+            border: 1px solid #d2d2d7;
+            border-radius: 10px;
+            font-size: 1rem;
+        }
+        .total-box {
+            background: #f5f5f7;
+            padding: 1rem;
+            border-radius: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1.5rem;
+            font-weight: 600;
+        }
+        .total-price {
+            font-size: 1.3rem;
+            color: #0071e3;
+        }
+        .terms {
+            background: white;
+            border-radius: 18px;
+            padding: 1.8rem;
+            margin-top: 2rem;
+        }
+        .terms ul {
+            margin-left: 1.2rem;
+            color: #515154;
+        }
+        .terms li {
+            margin-bottom: 0.5rem;
+        }
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: #86868b;
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Soka<span>Rent</span></div>
+        <div class="header-right">
+            <nav>
+                <a href="#katalog">Unit</a>
+                <a href="#booking">Booking</a>
+                <a href="#syarat">Syarat</a>
+            </nav>
+            <button class="btn-install" id="installBtn" onclick="pasangAplikasi()">Install App</button>
+        </div>
+    </header>
+
+    <section class="hero">
+        <span class="app-pill">SokaRent Mobile Web App</span>
+        <h1>Sewa iPhone Praktis di SokaRent.</h1>
+        <p>Butuh kamera jernih untuk konser, liburan, atau konten? Unit terawat, baterai sehat, dan booking cepat langsung ke WhatsApp.</p>
+        <a href="#katalog" class="btn-primary">Pilih Unit Sekarang</a>
+    </section>
+
+    <div class="container" id="katalog">
+        <h2 class="section-title">Pilihan Unit Tersedia</h2>
+        <div class="grid">
+            <div class="card">
+                <div>
+                    <span class="badge">Favorit Konser</span>
+                    <h3>iPhone 13</h3>
+                    <p class="specs">128GB • Dual Camera 4K • Battery Health 90%+</p>
+                </div>
+                <div>
+                    <div class="price">Rp 150.000 <span>/ hari</span></div>
+                    <button class="btn-primary" style="width:100%" onclick="pilihUnit('iPhone 13', 150000)">Sewa Unit Ini</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div>
+                    <span class="badge">Pro Camera</span>
+                    <h3>iPhone 14 Pro</h3>
+                    <p class="specs">256GB • 48MP Telephoto • Dynamic Island</p>
+                </div>
+                <div>
+                    <div class="price">Rp 250.000 <span>/ hari</span></div>
+                    <button class="btn-primary" style="width:100%" onclick="pilihUnit('iPhone 14 Pro', 250000)">Sewa Unit Ini</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div>
+                    <span class="badge">Zoom 5x Terbaik</span>
+                    <h3>iPhone 15 Pro Max</h3>
+                    <p class="specs">256GB • Titanium • 5x Optical Zoom • USB-C</p>
+                </div>
+                <div>
+                    <div class="price">Rp 350.000 <span>/ hari</span></div>
+                    <button class="btn-primary" style="width:100%" onclick="pilihUnit('iPhone 15 Pro Max', 350000)">Sewa Unit Ini</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container" id="booking">
+        <h2 class="section-title">Formulir Pemesanan SokaRent</h2>
+        <div class="booking-box">
+            <div class="form-group">
+                <label>Nama Lengkap</label>
+                <input type="text" id="nama" placeholder="Masukkan nama sesuai KTP">
+            </div>
+            <div class="form-group">
+                <label>Pilih Tipe iPhone</label>
+                <select id="unit" onchange="hitungTotal()">
+                    <option value="150000" data-nama="iPhone 13">iPhone 13 - Rp 150.000/hari</option>
+                    <option value="250000" data-nama="iPhone 14 Pro">iPhone 14 Pro - Rp 250.000/hari</option>
+                    <option value="350000" data-nama="iPhone 15 Pro Max">iPhone 15 Pro Max - Rp 350.000/hari</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Tanggal Mulai Sewa</label>
+                <input type="date" id="tanggal">
+            </div>
+            <div class="form-group">
+                <label>Durasi Sewa (Hari)</label>
+                <input type="number" id="durasi" value="1" min="1" max="30" onchange="hitungTotal()" onkeyup="hitungTotal()">
+            </div>
+            <div class="total-box">
+                <span>Estimasi Total:</span>
+                <span class="total-price" id="totalHarga">Rp 150.000</span>
+            </div>
+            <button class="btn-primary" style="width:100%" onclick="kirimWhatsApp()">Pesan via WhatsApp</button>
+        </div>
+
+        <div class="terms" id="syarat">
+            <h3 style="margin-bottom: 0.8rem;">Syarat & Ketentuan Sewa SokaRent</h3>
+            <ul>
+                <li>Wajib menyerahkan minimal 2 identitas asli yang masih berlaku (e-KTP, SIM, Kartu Mahasiswa/Pelajar, atau KK) sebagai jaminan.</li>
+                <li>Bersedia difoto bersama unit saat serah terima (COD / ambil di lokasi).</li>
+                <li>Kelengkapan yang didapat: Unit iPhone, kabel charger, dan softcase.</li>
+                <li>Keterlambatan pengembalian dikenakan denda Rp 25.000/jam.</li>
+                <li>Kerusakan akibat kelalaian penyewa (jatuh, terkena air, layar pecah) menjadi tanggung jawab penyewa.</li>
+            </ul>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2026 SokaRent. All rights reserved.
+    </footer>
+
+    <script>
+        function formatRupiah(angka) {
+            return "Rp " + angka.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+        }
+
+        function hitungTotal() {
+            const selectUnit = document.getElementById("unit");
+            const hargaPerHari = parseInt(selectUnit.value);
+            const durasi = parseInt(document.getElementById("durasi").value) || 1;
+            const total = hargaPerHari * durasi;
+            document.getElementById("totalHarga").innerText = formatRupiah(total);
+        }
+
+        function pilihUnit(namaUnit, harga) {
+            const selectUnit = document.getElementById("unit");
+            selectUnit.value = harga;
+            hitungTotal();
+            document.getElementById("booking").scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function kirimWhatsApp() {
+            const nomorWA = "6287763427271";
+            const nama = document.getElementById("nama").value.trim();
+            const selectUnit = document.getElementById("unit");
+            const namaUnit = selectUnit.options[selectUnit.selectedIndex].getAttribute("data-nama");
+            const tanggal = document.getElementById("tanggal").value;
+            const durasi = document.getElementById("durasi").value;
+            const total = document.getElementById("totalHarga").innerText;
+
+            if (!nama || !tanggal) {
+                alert("Mohon lengkapi Nama dan Tanggal Mulai Sewa terlebih dahulu.");
+                return;
+            }
+
+            const pesan = `Halo Admin SokaRent, saya ingin booking sewa iPhone:%0A%0A` +
+                          `• *Nama:* ${nama}%0A` +
+                          `• *Unit:* ${namaUnit}%0A` +
+                          `• *Tanggal Mulai:* ${tanggal}%0A` +
+                          `• *Durasi:* ${durasi} hari%0A` +
+                          `• *Estimasi Total:* ${total}%0A%0A` +
+                          `Apakah unit tersedia untuk tanggal tersebut?`;
+
+            window.open(`https://wa.me/${nomorWA}?text=${pesan}`, "_blank");
+        }
+
+        // Konfigurasi PWA (Web App Manifest & Service Worker)
+        let deferredPrompt;
+        const manifestData = {
+            name: "SokaRent - Sewa iPhone",
+            short_name: "SokaRent",
+            start_url: "./",
+            display: "standalone",
+            background_color: "#f5f5f7",
+            theme_color: "#0071e3",
+            description: "Aplikasi web penyewaan iPhone praktis dan cepat."
+        };
+        const manifestBlob = new Blob([JSON.stringify(manifestData)], { type: "application/json" });
+        document.getElementById("pwa-manifest").setAttribute("href", URL.createObjectURL(manifestBlob));
+
+        window.addEventListener("beforeinstallprompt", (e) => {
+            e.preventDefault();
+            deferredPrompt = e;
+        });
+
+        function pasangAplikasi() {
+            if (deferredPrompt) {
+                deferredPrompt.prompt();
+                deferredPrompt.userChoice.then(() => {
+                    deferredPrompt = null;
+                });
+            } else {
+                alert("Untuk menginstall SokaRent ke layar utama:\n• Android (Chrome): ketuk menu (⋮) lalu pilih 'Tambahkan ke layar utama'.\n• iPhone (Safari): ketuk tombol Share lalu pilih 'Tambah ke Layar Utama'.");
+            }
+        }
+
+        if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost" || location.hostname === "127.0.0.1")) {
+            const swCode = `
+                self.addEventListener("install", (event) => self.skipWaiting());
+                self.addEventListener("activate", (event) => event.waitUntil(self.clients.claim()));
+                self.addEventListener("fetch", (event) => {
+                    event.respondWith(fetch(event.request).catch(() => caches.match(event.request)));
+                });
+            `;
+            const swBlob = new Blob([swCode], { type: "application/javascript" });
+            navigator.serviceWorker.register(URL.createObjectURL(swBlob)).catch(() => {});
+        }
+    </script>
+</body>
+</html>
