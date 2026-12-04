@@ -3,11 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="SokaRent - Sewa dan jual beli iPhone second praktis dan terpercaya di area Banyumas, Banjarnegara, Cilacap, dan sekitarnya. Pilihan iPhone 13 hingga iPhone 17 dan COD fleksibel.">
-    <meta name="keywords" content="SokaRent, sewa iphone banyumas, sewa iphone banjarnegara, sewa iphone cilacap, jual beli iphone second, iphone bekas, COD iphone, booking iphone whatsapp">
+    <meta name="description" content="SokaRent - Sewa dan jual beli iPhone second praktis dan terpercaya di area Banyumas, Banjarnegara, Cilacap, dan sekitarnya. Diskon 15% sewa unit pilihan & COD fleksibel.">
+    <meta name="keywords" content="SokaRent, sewa iphone banyumas, sewa iphone banjarnegara, sewa iphone cilacap, jual beli iphone second, diskon sewa iphone, COD iphone, booking iphone whatsapp">
     <meta name="robots" content="index, follow">
     <meta property="og:title" content="SokaRent - Sewa & Jual Beli iPhone Second (Banyumas, Banjarnegara & Cilacap)">
-    <meta property="og:description" content="Sewa dan jual beli iPhone second seri 13 sampai seri 17 di SokaRent untuk area Banyumas, Banjarnegara, Cilacap, dan sekitarnya.">
+    <meta property="og:description" content="Promo diskon 15% sewa iPhone second seri 13 sampai seri 17 di SokaRent untuk area Banyumas, Banjarnegara, Cilacap, dan sekitarnya.">
     <meta property="og:type" content="website">
     <meta name="theme-color" content="#0f172a">
     <meta name="apple-mobile-web-app-capable" content="yes">
@@ -230,6 +230,12 @@
             transform: translateY(-4px);
             box-shadow: 0 10px 24px rgba(15, 23, 42, 0.07);
         }
+        .badge-row {
+            display: flex;
+            gap: 0.45rem;
+            flex-wrap: wrap;
+            margin-bottom: 0.8rem;
+        }
         .badge {
             background: #e8f2ff;
             color: #0071e3;
@@ -237,8 +243,14 @@
             font-weight: 700;
             padding: 0.3rem 0.7rem;
             border-radius: 6px;
-            align-self: flex-start;
-            margin-bottom: 0.8rem;
+        }
+        .badge-disc {
+            background: #fee2e2;
+            color: #b91c1c;
+            font-size: 0.74rem;
+            font-weight: 700;
+            padding: 0.3rem 0.7rem;
+            border-radius: 6px;
         }
         .badge-new {
             background: #ecfdf5;
@@ -258,6 +270,12 @@
             color: #64748b;
             font-size: 0.88rem;
             margin-bottom: 1.2rem;
+        }
+        .old-price {
+            font-size: 0.88rem;
+            color: #94a3b8;
+            text-decoration: line-through;
+            margin-bottom: 0.1rem;
         }
         .price {
             font-size: 1.25rem;
@@ -431,7 +449,7 @@
         <div class="logo">Soka<span>Rent</span></div>
         <div class="header-right">
             <nav>
-                <a href="#katalog">Sewa</a>
+                <a href="#katalog">Sewa (Diskon 15%)</a>
                 <a href="#jual-beli">Jual Beli Second</a>
                 <a href="#lokasi">Lokasi & COD</a>
                 <a href="#booking">Booking</a>
@@ -443,17 +461,17 @@
 
     <section class="hero">
         <div class="hero-inner">
-            <span class="app-pill">SokaRent • Banyumas, Banjarnegara & Cilacap</span>
+            <span class="app-pill">SokaRent • Diskon 15% Sewa • Banyumas, Banjarnegara & Cilacap</span>
             <h1>Sewa & Jual Beli iPhone Second Praktis di SokaRent.</h1>
-            <p>Layanan sewa dan jual beli iPhone second seri 13 sampai seri 17 untuk area Banyumas, Banjarnegara, Cilacap, dan sekitarnya. Unit terawat, estimasi harga jelas, dan COD fleksibel.</p>
+            <p>Layanan sewa (diskon 15% semua unit) dan jual beli iPhone second seri 13 sampai seri 17 untuk area Banyumas, Banjarnegara, Cilacap, dan sekitarnya. Unit terawat, estimasi harga jelas, dan COD fleksibel.</p>
             <div class="hero-actions">
-                <a href="#katalog" class="btn-primary">Lihat Unit Sewa</a>
+                <a href="#katalog" class="btn-primary">Lihat Unit Sewa (Diskon 15%)</a>
                 <a href="#jual-beli" class="btn-secondary">Jual Beli Second</a>
             </div>
             <div class="hero-highlights">
                 <div class="highlight-item">
-                    <strong>Unit Terawat & Sehat</strong>
-                    <span>Dicek rutin sebelum diserahkan</span>
+                    <strong>Promo Diskon 15%</strong>
+                    <span>Berlaku untuk semua unit sewa</span>
                 </div>
                 <div class="highlight-item">
                     <strong>Seri 13 s/d 17</strong>
@@ -468,90 +486,118 @@
     </section>
 
     <div class="container" id="katalog">
-        <h2 class="section-title">Pilihan Unit Sewa</h2>
-        <p class="section-subtitle">Klik "Sewa Unit Ini" untuk otomatis memilih unit di kalkulator booking</p>
+        <h2 class="section-title">Pilihan Unit Sewa (Diskon 15%)</h2>
+        <p class="section-subtitle">Semua tarif harian sudah mendapat potongan diskon 15% — klik "Sewa Unit Ini" untuk hitung otomatis</p>
         <div class="grid">
             <div class="card">
                 <div>
-                    <span class="badge">Favorit Konser</span>
+                    <div class="badge-row">
+                        <span class="badge">Favorit Konser</span>
+                        <span class="badge-disc">Diskon 15%</span>
+                    </div>
                     <h3>iPhone 13</h3>
                     <p class="specs">128GB • Dual Camera 4K • Battery Health 90%+</p>
                 </div>
                 <div>
-                    <div class="price">Rp 150.000 <span>/ hari</span></div>
-                    <button class="btn-primary" style="width:100%" onclick="pilihUnit('iPhone 13', 150000)">Sewa Unit Ini</button>
+                    <div class="old-price">Rp 150.000 / hari</div>
+                    <div class="price">Rp 127.500 <span>/ hari</span></div>
+                    <button class="btn-primary" style="width:100%" onclick="pilihUnit('iPhone 13', 127500)">Sewa Unit Ini</button>
                 </div>
             </div>
 
             <div class="card">
                 <div>
-                    <span class="badge">Pro Camera</span>
+                    <div class="badge-row">
+                        <span class="badge">Pro Camera</span>
+                        <span class="badge-disc">Diskon 15%</span>
+                    </div>
                     <h3>iPhone 14 Pro</h3>
                     <p class="specs">256GB • 48MP Telephoto • Dynamic Island</p>
                 </div>
                 <div>
-                    <div class="price">Rp 250.000 <span>/ hari</span></div>
-                    <button class="btn-primary" style="width:100%" onclick="pilihUnit('iPhone 14 Pro', 250000)">Sewa Unit Ini</button>
+                    <div class="old-price">Rp 250.000 / hari</div>
+                    <div class="price">Rp 212.500 <span>/ hari</span></div>
+                    <button class="btn-primary" style="width:100%" onclick="pilihUnit('iPhone 14 Pro', 212500)">Sewa Unit Ini</button>
                 </div>
             </div>
 
             <div class="card">
                 <div>
-                    <span class="badge">Zoom 5x</span>
+                    <div class="badge-row">
+                        <span class="badge">Zoom 5x</span>
+                        <span class="badge-disc">Diskon 15%</span>
+                    </div>
                     <h3>iPhone 15 Pro Max</h3>
                     <p class="specs">256GB • Titanium • 5x Optical Zoom • USB-C</p>
                 </div>
                 <div>
-                    <div class="price">Rp 350.000 <span>/ hari</span></div>
-                    <button class="btn-primary" style="width:100%" onclick="pilihUnit('iPhone 15 Pro Max', 350000)">Sewa Unit Ini</button>
+                    <div class="old-price">Rp 350.000 / hari</div>
+                    <div class="price">Rp 297.500 <span>/ hari</span></div>
+                    <button class="btn-primary" style="width:100%" onclick="pilihUnit('iPhone 15 Pro Max', 297500)">Sewa Unit Ini</button>
                 </div>
             </div>
 
             <div class="card">
                 <div>
-                    <span class="badge badge-new">Gen 16</span>
+                    <div class="badge-row">
+                        <span class="badge badge-new">Gen 16</span>
+                        <span class="badge-disc">Diskon 15%</span>
+                    </div>
                     <h3>iPhone 16</h3>
                     <p class="specs">128GB • Camera Control • A18 Chip • Performa Gesit</p>
                 </div>
                 <div>
-                    <div class="price">Rp 300.000 <span>/ hari</span></div>
-                    <button class="btn-primary" style="width:100%" onclick="pilihUnit('iPhone 16', 300000)">Sewa Unit Ini</button>
+                    <div class="old-price">Rp 300.000 / hari</div>
+                    <div class="price">Rp 255.000 <span>/ hari</span></div>
+                    <button class="btn-primary" style="width:100%" onclick="pilihUnit('iPhone 16', 255000)">Sewa Unit Ini</button>
                 </div>
             </div>
 
             <div class="card">
                 <div>
-                    <span class="badge badge-new">Gen 16 Pro</span>
+                    <div class="badge-row">
+                        <span class="badge badge-new">Gen 16 Pro</span>
+                        <span class="badge-disc">Diskon 15%</span>
+                    </div>
                     <h3>iPhone 16 Pro</h3>
                     <p class="specs">256GB • 48MP Ultra Wide & 5x Zoom • 4K120 Dolby Vision</p>
                 </div>
                 <div>
-                    <div class="price">Rp 400.000 <span>/ hari</span></div>
-                    <button class="btn-primary" style="width:100%" onclick="pilihUnit('iPhone 16 Pro', 400000)">Sewa Unit Ini</button>
+                    <div class="old-price">Rp 400.000 / hari</div>
+                    <div class="price">Rp 340.000 <span>/ hari</span></div>
+                    <button class="btn-primary" style="width:100%" onclick="pilihUnit('iPhone 16 Pro', 340000)">Sewa Unit Ini</button>
                 </div>
             </div>
 
             <div class="card">
                 <div>
-                    <span class="badge badge-new">Seri Terbaru</span>
+                    <div class="badge-row">
+                        <span class="badge badge-new">Seri Terbaru</span>
+                        <span class="badge-disc">Diskon 15%</span>
+                    </div>
                     <h3>iPhone 17</h3>
                     <p class="specs">256GB • Layar 120Hz ProMotion • Kamera Depan & Belakang Tajam</p>
                 </div>
                 <div>
-                    <div class="price">Rp 450.000 <span>/ hari</span></div>
-                    <button class="btn-primary" style="width:100%" onclick="pilihUnit('iPhone 17', 450000)">Sewa Unit Ini</button>
+                    <div class="old-price">Rp 450.000 / hari</div>
+                    <div class="price">Rp 382.500 <span>/ hari</span></div>
+                    <button class="btn-primary" style="width:100%" onclick="pilihUnit('iPhone 17', 382500)">Sewa Unit Ini</button>
                 </div>
             </div>
 
             <div class="card">
                 <div>
-                    <span class="badge badge-new">Flagship</span>
+                    <div class="badge-row">
+                        <span class="badge badge-new">Flagship</span>
+                        <span class="badge-disc">Diskon 15%</span>
+                    </div>
                     <h3>iPhone 17 Pro</h3>
                     <p class="specs">256GB • Sistem Kamera Pro Generasi Baru • Performa Maksimal</p>
                 </div>
                 <div>
-                    <div class="price">Rp 550.000 <span>/ hari</span></div>
-                    <button class="btn-primary" style="width:100%" onclick="pilihUnit('iPhone 17 Pro', 550000)">Sewa Unit Ini</button>
+                    <div class="old-price">Rp 550.000 / hari</div>
+                    <div class="price">Rp 467.500 <span>/ hari</span></div>
+                    <button class="btn-primary" style="width:100%" onclick="pilihUnit('iPhone 17 Pro', 467500)">Sewa Unit Ini</button>
                 </div>
             </div>
         </div>
@@ -726,22 +772,22 @@
 
     <div class="container" id="booking">
         <h2 class="section-title">Formulir Pemesanan Sewa SokaRent</h2>
-        <p class="section-subtitle">Estimasi dihitung otomatis dan langsung dikirim ke WhatsApp admin</p>
+        <p class="section-subtitle">Harga sudah termasuk diskon 15%, dihitung otomatis dan langsung dikirim ke WhatsApp admin</p>
         <div class="booking-box">
             <div class="form-group">
                 <label>Nama Lengkap</label>
                 <input type="text" id="nama" placeholder="Masukkan nama sesuai KTP">
             </div>
             <div class="form-group">
-                <label>Pilih Tipe iPhone</label>
+                <label>Pilih Tipe iPhone (Sudah Diskon 15%)</label>
                 <select id="unit" onchange="hitungTotal()">
-                    <option value="150000" data-nama="iPhone 13">iPhone 13 - Rp 150.000/hari</option>
-                    <option value="250000" data-nama="iPhone 14 Pro">iPhone 14 Pro - Rp 250.000/hari</option>
-                    <option value="350000" data-nama="iPhone 15 Pro Max">iPhone 15 Pro Max - Rp 350.000/hari</option>
-                    <option value="300000" data-nama="iPhone 16">iPhone 16 - Rp 300.000/hari</option>
-                    <option value="400000" data-nama="iPhone 16 Pro">iPhone 16 Pro - Rp 400.000/hari</option>
-                    <option value="450000" data-nama="iPhone 17">iPhone 17 - Rp 450.000/hari</option>
-                    <option value="550000" data-nama="iPhone 17 Pro">iPhone 17 Pro - Rp 550.000/hari</option>
+                    <option value="127500" data-nama="iPhone 13 (Diskon 15%)">iPhone 13 - Rp 127.500/hari (dari Rp 150.000)</option>
+                    <option value="212500" data-nama="iPhone 14 Pro (Diskon 15%)">iPhone 14 Pro - Rp 212.500/hari (dari Rp 250.000)</option>
+                    <option value="297500" data-nama="iPhone 15 Pro Max (Diskon 15%)">iPhone 15 Pro Max - Rp 297.500/hari (dari Rp 350.000)</option>
+                    <option value="255000" data-nama="iPhone 16 (Diskon 15%)">iPhone 16 - Rp 255.000/hari (dari Rp 300.000)</option>
+                    <option value="340000" data-nama="iPhone 16 Pro (Diskon 15%)">iPhone 16 Pro - Rp 340.000/hari (dari Rp 400.000)</option>
+                    <option value="382500" data-nama="iPhone 17 (Diskon 15%)">iPhone 17 - Rp 382.500/hari (dari Rp 450.000)</option>
+                    <option value="467500" data-nama="iPhone 17 Pro (Diskon 15%)">iPhone 17 Pro - Rp 467.500/hari (dari Rp 550.000)</option>
                 </select>
             </div>
             <div class="form-group">
@@ -761,8 +807,8 @@
                 <input type="number" id="durasi" value="1" min="1" max="30" onchange="hitungTotal()" onkeyup="hitungTotal()">
             </div>
             <div class="total-box">
-                <span>Estimasi Total Sewa:</span>
-                <span class="total-price" id="totalHarga">Rp 150.000</span>
+                <span>Estimasi Total Sewa (Diskon 15%):</span>
+                <span class="total-price" id="totalHarga">Rp 127.500</span>
             </div>
             <button class="btn-primary" style="width:100%" onclick="kirimWhatsApp()">Pesan via WhatsApp</button>
         </div>
@@ -893,13 +939,13 @@
                 return;
             }
 
-            const pesan = `Halo Admin SokaRent, saya ingin booking sewa iPhone:%0A%0A` +
+            const pesan = `Halo Admin SokaRent, saya ingin booking sewa iPhone (Promo Diskon 15%):%0A%0A` +
                           `• *Nama:* ${nama}%0A` +
                           `• *Unit:* ${namaUnit}%0A` +
                           `• *Pengambilan/COD:* ${metodeCod}%0A` +
                           `• *Tanggal Mulai:* ${tanggal}%0A` +
                           `• *Durasi:* ${durasi} hari%0A` +
-                          `• *Estimasi Total:* ${total}%0A%0A` +
+                          `• *Estimasi Total (Diskon 15%):* ${total}%0A%0A` +
                           `Apakah unit tersedia untuk tanggal dan lokasi tersebut?`;
 
             window.open(`https://wa.me/${NOMOR_WA_SOKARENT}?text=${pesan}`, "_blank");
