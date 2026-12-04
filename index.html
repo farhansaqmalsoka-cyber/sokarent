@@ -3,17 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="SokaRent - Jasa sewa iPhone praktis dan terpercaya untuk konser, liburan, dan konten. Pilihan iPhone 13 hingga iPhone 17, baterai sehat, dan layanan COD area lokal.">
-    <meta name="keywords" content="SokaRent, sewa iphone, rental iphone, sewa iphone 16, sewa iphone 17, sewa iphone purwokerto, sewa iphone cilacap, COD iphone, booking iphone whatsapp">
+    <meta name="description" content="SokaRent - Sewa dan jual beli iPhone praktis dan terpercaya di area Banyumas, Banjarnegara, Cilacap, dan sekitarnya. Pilihan iPhone 13 hingga iPhone 17 dan COD fleksibel.">
+    <meta name="keywords" content="SokaRent, sewa iphone banyumas, sewa iphone banjarnegara, sewa iphone cilacap, jual beli iphone, harga iphone desember 2026, COD iphone, booking iphone whatsapp">
     <meta name="robots" content="index, follow">
-    <meta property="og:title" content="SokaRent - Sewa iPhone Praktis & Terpercaya">
-    <meta property="og:description" content="Sewa iPhone seri 13 sampai seri 17 di SokaRent untuk konser, liburan, atau bikin konten. Proses cepat, syarat jelas, dan layanan COD.">
+    <meta property="og:title" content="SokaRent - Sewa & Jual Beli iPhone Area Banyumas, Banjarnegara & Cilacap">
+    <meta property="og:description" content="Sewa dan jual beli iPhone seri 13 sampai seri 17 di SokaRent untuk area Banyumas, Banjarnegara, Cilacap, dan sekitarnya.">
     <meta property="og:type" content="website">
     <meta name="theme-color" content="#0f172a">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="default">
     <meta name="apple-mobile-web-app-title" content="SokaRent">
-    <title>SokaRent - Sewa iPhone Praktis, Terpercaya & Bisa COD</title>
+    <title>SokaRent - Sewa & Jual Beli iPhone (Banyumas, Banjarnegara & Cilacap)</title>
     <link id="pwa-manifest" rel="manifest">
     <style>
         * {
@@ -31,7 +31,7 @@
             line-height: 1.6;
         }
         header {
-            background-color: rgba(255, 255, 255, 0.88);
+            background-color: rgba(255, 255, 255, 0.9);
             backdrop-filter: blur(14px);
             padding: 0.95rem 5%;
             position: sticky;
@@ -84,20 +84,28 @@
             background-color: #1e293b;
         }
         .hero {
-            padding: 4.2rem 5% 3.2rem;
-            background: radial-gradient(circle at top right, rgba(0, 113, 227, 0.12), transparent 45%),
-                        linear-gradient(180deg, #ffffff 0%, #f4f6f9 100%);
-            border-bottom: 1px solid rgba(15, 23, 42, 0.05);
+            position: relative;
+            padding: 4.5rem 5% 3.5rem;
+            background-image: linear-gradient(180deg, rgba(15, 23, 42, 0.78) 0%, rgba(15, 23, 42, 0.88) 100%),
+                              url('a65fde7d.jpeg');
+            background-size: cover;
+            background-position: center;
+            color: #ffffff;
+            border-bottom: 1px solid rgba(15, 23, 42, 0.12);
         }
         .hero-inner {
             max-width: 860px;
             margin: 0 auto;
             text-align: center;
+            position: relative;
+            z-index: 2;
         }
         .app-pill {
             display: inline-block;
-            background: #e8f2ff;
-            color: #0071e3;
+            background: rgba(255, 255, 255, 0.16);
+            backdrop-filter: blur(8px);
+            color: #e0f2fe;
+            border: 1px solid rgba(255, 255, 255, 0.24);
             font-size: 0.8rem;
             font-weight: 700;
             letter-spacing: 0.2px;
@@ -110,13 +118,13 @@
             font-weight: 800;
             margin-bottom: 0.9rem;
             letter-spacing: -1.2px;
-            color: #0f172a;
+            color: #ffffff;
             line-height: 1.15;
         }
         .hero p {
             font-size: 1.08rem;
-            color: #475569;
-            max-width: 650px;
+            color: #e2e8f0;
+            max-width: 660px;
             margin: 0 auto 1.9rem;
         }
         .hero-actions {
@@ -144,20 +152,20 @@
             transform: translateY(-1px);
         }
         .btn-secondary {
-            background-color: #ffffff;
+            background-color: rgba(255, 255, 255, 0.92);
             color: #0f172a;
             padding: 0.82rem 1.65rem;
             border-radius: 980px;
             text-decoration: none;
             font-weight: 600;
             display: inline-block;
-            border: 1px solid #cbd5e1;
+            border: 1px solid rgba(255, 255, 255, 0.4);
             font-size: 0.98rem;
             transition: border-color 0.2s, background 0.2s;
         }
         .btn-secondary:hover {
-            border-color: #94a3b8;
-            background-color: #f8fafc;
+            border-color: #ffffff;
+            background-color: #ffffff;
         }
         .hero-highlights {
             display: grid;
@@ -168,21 +176,22 @@
             text-align: left;
         }
         .highlight-item {
-            background: rgba(255, 255, 255, 0.85);
-            border: 1px solid rgba(15, 23, 42, 0.07);
+            background: rgba(15, 23, 42, 0.65);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.16);
             border-radius: 14px;
             padding: 0.95rem 1.1rem;
-            box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
         }
         .highlight-item strong {
             display: block;
             font-size: 0.92rem;
-            color: #0f172a;
+            color: #ffffff;
             margin-bottom: 0.15rem;
         }
         .highlight-item span {
             font-size: 0.82rem;
-            color: #64748b;
+            color: #cbd5e1;
         }
         .container {
             max-width: 1120px;
@@ -236,6 +245,10 @@
             background: #ecfdf5;
             color: #047857;
         }
+        .badge-trade {
+            background: #fef3c7;
+            color: #b45309;
+        }
         .card h3 {
             font-size: 1.28rem;
             font-weight: 700;
@@ -248,15 +261,76 @@
             margin-bottom: 1.2rem;
         }
         .price {
-            font-size: 1.35rem;
+            font-size: 1.25rem;
             font-weight: 800;
             color: #0f172a;
             margin-bottom: 1rem;
         }
         .price span {
-            font-size: 0.84rem;
+            font-size: 0.82rem;
             font-weight: 500;
             color: #64748b;
+        }
+        .trade-box {
+            background: #ffffff;
+            border: 1px solid rgba(15, 23, 42, 0.06);
+            border-radius: 20px;
+            padding: 2rem;
+            max-width: 660px;
+            margin: 1.5rem auto 0;
+            box-shadow: 0 6px 20px rgba(15, 23, 42, 0.05);
+        }
+        .preview-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+            gap: 0.75rem;
+            margin-top: 0.75rem;
+        }
+        .preview-item {
+            border: 1px solid #e2e8f0;
+            border-radius: 10px;
+            overflow: hidden;
+            background: #f8fafc;
+            padding: 0.25rem;
+        }
+        .preview-item img {
+            width: 100%;
+            height: 92px;
+            object-fit: cover;
+            border-radius: 8px;
+            display: block;
+        }
+        .preview-caption {
+            font-size: 0.72rem;
+            color: #475569;
+            margin-top: 0.25rem;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .checkbox-group {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.6rem;
+            background: #f8fafc;
+            border: 1px solid #cbd5e1;
+            border-radius: 12px;
+            padding: 0.9rem;
+            margin-bottom: 1.2rem;
+            font-size: 0.88rem;
+            color: #1e293b;
+        }
+        .checkbox-group input[type="checkbox"] {
+            margin-top: 0.2rem;
+            width: 17px;
+            height: 17px;
+            flex-shrink: 0;
+            cursor: pointer;
+        }
+        .wa-note {
+            font-size: 0.8rem;
+            color: #64748b;
+            margin-top: 0.35rem;
         }
         .info-grid {
             display: grid;
@@ -299,7 +373,7 @@
             color: #1e293b;
             margin-bottom: 0.4rem;
         }
-        .form-group input, .form-group select {
+        .form-group input, .form-group select, .form-group textarea {
             width: 100%;
             padding: 0.78rem;
             border: 1px solid #cbd5e1;
@@ -307,6 +381,7 @@
             font-size: 0.98rem;
             color: #0f172a;
             background: #ffffff;
+            font-family: inherit;
         }
         .total-box {
             background: #f1f5f9;
@@ -319,7 +394,7 @@
             font-weight: 600;
         }
         .total-price {
-            font-size: 1.32rem;
+            font-size: 1.22rem;
             font-weight: 800;
             color: #0071e3;
         }
@@ -357,7 +432,8 @@
         <div class="logo">Soka<span>Rent</span></div>
         <div class="header-right">
             <nav>
-                <a href="#katalog">Unit</a>
+                <a href="#katalog">Sewa</a>
+                <a href="#jual-beli">Jual Beli</a>
                 <a href="#lokasi">Lokasi & COD</a>
                 <a href="#booking">Booking</a>
                 <a href="#syarat">Syarat</a>
@@ -368,12 +444,12 @@
 
     <section class="hero">
         <div class="hero-inner">
-            <span class="app-pill">SokaRent • Sewa iPhone & COD Lokal</span>
-            <h1>Sewa iPhone Elegan & Praktis di SokaRent.</h1>
-            <p>Mulai dari seri favorit konser hingga iPhone 16 dan iPhone 17 untuk hasil foto-video maksimal. Unit terawat, baterai sehat, dan proses booking cepat lewat WhatsApp.</p>
+            <span class="app-pill">SokaRent • Banyumas, Banjarnegara & Cilacap</span>
+            <h1>Sewa & Jual Beli iPhone Praktis di SokaRent.</h1>
+            <p>Layanan sewa dan jual beli iPhone seri 13 sampai seri 17 untuk area Banyumas, Banjarnegara, Cilacap, dan sekitarnya. Unit terawat, estimasi harga jelas, dan COD fleksibel.</p>
             <div class="hero-actions">
-                <a href="#katalog" class="btn-primary">Lihat Katalog Unit</a>
-                <a href="#booking" class="btn-secondary">Hitung & Booking</a>
+                <a href="#katalog" class="btn-primary">Lihat Unit Sewa</a>
+                <a href="#jual-beli" class="btn-secondary">Menu Jual Beli</a>
             </div>
             <div class="hero-highlights">
                 <div class="highlight-item">
@@ -382,18 +458,18 @@
                 </div>
                 <div class="highlight-item">
                     <strong>Seri 13 s/d 17</strong>
-                    <span>Pilihan lengkap sesuai kebutuhan</span>
+                    <span>Opsi sewa & jual beli lengkap</span>
                 </div>
                 <div class="highlight-item">
-                    <strong>COD & Ambil Fleksibel</strong>
-                    <span>Sesuai kesepakatan jadwal & lokasi</span>
+                    <strong>Banyumas • Banjarnegara • Cilacap</strong>
+                    <span>COD & pengambilan fleksibel</span>
                 </div>
             </div>
         </div>
     </section>
 
     <div class="container" id="katalog">
-        <h2 class="section-title">Pilihan Unit Tersedia</h2>
+        <h2 class="section-title">Pilihan Unit Sewa</h2>
         <p class="section-subtitle">Klik "Sewa Unit Ini" untuk otomatis memilih unit di kalkulator booking</p>
         <div class="grid">
             <div class="card">
@@ -482,13 +558,161 @@
         </div>
     </div>
 
+    <div class="container" id="jual-beli">
+        <h2 class="section-title">Menu Jual Beli & Estimasi Harga Terkini</h2>
+        <p class="section-subtitle">Acuan estimasi pasar Desember 2026 (harga final menyesuaikan kondisi fisik, kapasitas, baterai & kelengkapan)</p>
+
+        <div class="grid">
+            <div class="card">
+                <div>
+                    <span class="badge badge-trade">Estimasi Second</span>
+                    <h3>iPhone 13</h3>
+                    <p class="specs">Acuan pasar unit second mulus / terawat</p>
+                </div>
+                <div>
+                    <div class="price">Rp 3,5 jt – Rp 5 jt</div>
+                    <button class="btn-primary" style="width:100%" onclick="pilihJualBeli('iPhone 13', 'Rp 3,5 jt – Rp 5 jt')">Tanya Jual / Beli</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div>
+                    <span class="badge badge-trade">Estimasi Second</span>
+                    <h3>iPhone 14 Pro</h3>
+                    <p class="specs">Acuan pasar unit second sesuai kondisi & storage</p>
+                </div>
+                <div>
+                    <div class="price">Rp 5 jt – Rp 10 jt</div>
+                    <button class="btn-primary" style="width:100%" onclick="pilihJualBeli('iPhone 14 Pro', 'Rp 5 jt – Rp 10 jt')">Tanya Jual / Beli</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div>
+                    <span class="badge badge-trade">Estimasi Second</span>
+                    <h3>iPhone 15 Pro Max</h3>
+                    <p class="specs">Acuan pasar unit second fullset / resmi</p>
+                </div>
+                <div>
+                    <div class="price">Rp 15,5 jt – Rp 17,6 jt</div>
+                    <button class="btn-primary" style="width:100%" onclick="pilihJualBeli('iPhone 15 Pro Max', 'Rp 15,5 jt – Rp 17,6 jt')">Tanya Jual / Beli</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div>
+                    <span class="badge badge-new">Estimasi Baru</span>
+                    <h3>iPhone 16</h3>
+                    <p class="specs">Acuan harga pasar unit baru resmi</p>
+                </div>
+                <div>
+                    <div class="price">Rp 17,7 jt – Rp 19,5 jt</div>
+                    <button class="btn-primary" style="width:100%" onclick="pilihJualBeli('iPhone 16', 'Rp 17,7 jt – Rp 19,5 jt')">Tanya Jual / Beli</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div>
+                    <span class="badge badge-new">Estimasi Baru</span>
+                    <h3>iPhone 16 Pro</h3>
+                    <p class="specs">Acuan harga pasar unit baru sesuai storage</p>
+                </div>
+                <div>
+                    <div class="price">Rp 17,5 jt – Rp 28 jt</div>
+                    <button class="btn-primary" style="width:100%" onclick="pilihJualBeli('iPhone 16 Pro', 'Rp 17,5 jt – Rp 28 jt')">Tanya Jual / Beli</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div>
+                    <span class="badge badge-new">Estimasi Baru</span>
+                    <h3>iPhone 17</h3>
+                    <p class="specs">Acuan harga pasar unit baru resmi</p>
+                </div>
+                <div>
+                    <div class="price">Rp 20 jt – Rp 24 jt</div>
+                    <button class="btn-primary" style="width:100%" onclick="pilihJualBeli('iPhone 17', 'Rp 20 jt – Rp 24 jt')">Tanya Jual / Beli</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div>
+                    <span class="badge badge-new">Estimasi Baru</span>
+                    <h3>iPhone 17 Pro</h3>
+                    <p class="specs">Acuan harga pasar unit baru sesuai storage</p>
+                </div>
+                <div>
+                    <div class="price">Rp 22,5 jt – Rp 32,2 jt</div>
+                    <button class="btn-primary" style="width:100%" onclick="pilihJualBeli('iPhone 17 Pro', 'Rp 22,5 jt – Rp 32,2 jt')">Tanya Jual / Beli</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="trade-box" id="form-jual-beli">
+            <h3 style="margin-bottom: 0.4rem; color: #0f172a;">Ajukan Beli atau Jual Unit (Foto & Keterangan Penjual)</h3>
+            <p style="font-size: 0.9rem; color: #64748b; margin-bottom: 1.2rem;">Khusus yang mau jual HP: pilih foto kondisi unit, tulis keterangan jujur & harga yang diinginkan, lalu kirim ke WhatsApp admin.</p>
+
+            <div class="form-group">
+                <label>Nama Penjual / Pembeli</label>
+                <input type="text" id="namaJb" placeholder="Masukkan nama kamu">
+            </div>
+
+            <div class="form-group">
+                <label>Jenis Transaksi</label>
+                <select id="jenisTransaksi" onchange="updateEstimasiJb()">
+                    <option value="Jual Unit ke SokaRent">Jual Unit ke SokaRent</option>
+                    <option value="Beli Unit iPhone">Beli Unit iPhone</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Model iPhone & Estimasi Acuan</label>
+                <select id="modelJb" onchange="updateEstimasiJb()">
+                    <option value="Rp 3,5 jt – Rp 5 jt" data-model="iPhone 13">iPhone 13 (Est. Rp 3,5 jt – Rp 5 jt)</option>
+                    <option value="Rp 5 jt – Rp 10 jt" data-model="iPhone 14 Pro">iPhone 14 Pro (Est. Rp 5 jt – Rp 10 jt)</option>
+                    <option value="Rp 15,5 jt – Rp 17,6 jt" data-model="iPhone 15 Pro Max">iPhone 15 Pro Max (Est. Rp 15,5 jt – Rp 17,6 jt)</option>
+                    <option value="Rp 17,7 jt – Rp 19,5 jt" data-model="iPhone 16">iPhone 16 (Est. Rp 17,7 jt – Rp 19,5 jt)</option>
+                    <option value="Rp 17,5 jt – Rp 28 jt" data-model="iPhone 16 Pro">iPhone 16 Pro (Est. Rp 17,5 jt – Rp 28 jt)</option>
+                    <option value="Rp 20 jt – Rp 24 jt" data-model="iPhone 17">iPhone 17 (Est. Rp 20 jt – Rp 24 jt)</option>
+                    <option value="Rp 22,5 jt – Rp 32,2 jt" data-model="iPhone 17 Pro">iPhone 17 Pro (Est. Rp 22,5 jt – Rp 32,2 jt)</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Keterangan Kondisi HP dari Penjual (Storage, BH, Minus, Kelengkapan, Harga)</label>
+                <textarea id="keteranganPenjual" rows="3" placeholder="Contoh: iPhone 14 Pro 256GB, Battery Health 89%, mulus pemakaian wajar tanpa dent, True Tone & Face ID aman, fullset box+kabel, buka harga Rp 8,2 jt, COD Banyumas/Banjarnegara/Cilacap."></textarea>
+            </div>
+
+            <div class="form-group">
+                <label>Foto Kondisi HP (Bisa Pilih Lebih dari 1 Foto untuk Pratinjau)</label>
+                <input type="file" id="fotoHpInput" accept="image/*" multiple onchange="tampilkanPreviewFoto()">
+                <div class="wa-note">Foto ditampilkan di sini untuk dicek sebelum dikirim; saat chat WhatsApp terbuka, lampirkan foto yang dipilih ke chat WhatsApp admin (087763427271).</div>
+                <div class="preview-grid" id="previewFotoGrid"></div>
+            </div>
+
+            <div class="checkbox-group">
+                <input type="checkbox" id="bersediaWA">
+                <label for="bersediaWA" style="font-weight: 500; margin: 0; cursor: pointer;">
+                    Saya bersedia menghubungi WhatsApp <strong>087763427271</strong> dan langsung mengirimkan foto kondisi HP beserta keterangan unit untuk dicek oleh SokaRent.
+                </label>
+            </div>
+
+            <div class="total-box">
+                <span>Estimasi Acuan Pasar:</span>
+                <span class="total-price" id="estimasiJbText">Rp 3,5 jt – Rp 5 jt</span>
+            </div>
+
+            <button class="btn-primary" style="width:100%" onclick="kirimJualBeliWA()">Kirim Keterangan & Buka WhatsApp</button>
+        </div>
+    </div>
+
     <div class="container" id="lokasi">
         <h2 class="section-title">Area Layanan, Lokasi & COD</h2>
         <p class="section-subtitle">Informasi serah terima unit dan jam layanan SokaRent</p>
         <div class="info-grid">
             <div class="info-card">
                 <h3>Area COD & Pengambilan</h3>
-                <p>Melayani COD dan pengambilan unit di area <strong>Purwokerto, Cilacap, dan sekitarnya</strong> dengan titik temu yang dapat disesuaikan saat konfirmasi WhatsApp.</p>
+                <p>Melayani COD dan pengambilan unit untuk area <strong>Banyumas, Banjarnegara, Cilacap, dan sekitarnya</strong> dengan titik temu yang dapat disesuaikan saat konfirmasi WhatsApp.</p>
             </div>
             <div class="info-card">
                 <h3>Jam Operasional</h3>
@@ -502,7 +726,7 @@
     </div>
 
     <div class="container" id="booking">
-        <h2 class="section-title">Formulir Pemesanan SokaRent</h2>
+        <h2 class="section-title">Formulir Pemesanan Sewa SokaRent</h2>
         <p class="section-subtitle">Estimasi dihitung otomatis dan langsung dikirim ke WhatsApp admin</p>
         <div class="booking-box">
             <div class="form-group">
@@ -524,7 +748,7 @@
             <div class="form-group">
                 <label>Metode Pengambilan / COD</label>
                 <select id="metodeCod">
-                    <option value="COD Area Layanan SokaRent">COD Area Layanan SokaRent</option>
+                    <option value="COD Area Banyumas, Banjarnegara & Cilacap">COD Area Banyumas, Banjarnegara & Cilacap</option>
                     <option value="Ambil Langsung di Lokasi">Ambil Langsung di Lokasi</option>
                     <option value="Atur Titik COD via Chat">Atur Titik COD via Chat</option>
                 </select>
@@ -538,7 +762,7 @@
                 <input type="number" id="durasi" value="1" min="1" max="30" onchange="hitungTotal()" onkeyup="hitungTotal()">
             </div>
             <div class="total-box">
-                <span>Estimasi Total:</span>
+                <span>Estimasi Total Sewa:</span>
                 <span class="total-price" id="totalHarga">Rp 150.000</span>
             </div>
             <button class="btn-primary" style="width:100%" onclick="kirimWhatsApp()">Pesan via WhatsApp</button>
@@ -557,10 +781,13 @@
     </div>
 
     <footer>
-        &copy; 2026 SokaRent. Layanan Sewa iPhone & COD Lokal.
+        &copy; 2026 SokaRent. Sewa & Jual Beli iPhone • Banyumas, Banjarnegara & Cilacap.
     </footer>
 
     <script>
+        const NOMOR_WA_SOKARENT = "6287763427271";
+        let daftarNamaFoto = [];
+
         function formatRupiah(angka) {
             return "Rp " + angka.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".");
         }
@@ -580,8 +807,80 @@
             document.getElementById("booking").scrollIntoView({ behavior: 'smooth' });
         }
 
+        function updateEstimasiJb() {
+            const selectJb = document.getElementById("modelJb");
+            document.getElementById("estimasiJbText").innerText = selectJb.value;
+        }
+
+        function pilihJualBeli(namaModel, estimasi) {
+            const selectJb = document.getElementById("modelJb");
+            for (let i = 0; i < selectJb.options.length; i++) {
+                if (selectJb.options[i].getAttribute("data-model") === namaModel) {
+                    selectJb.selectedIndex = i;
+                    break;
+                }
+            }
+            updateEstimasiJb();
+            document.getElementById("form-jual-beli").scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function tampilkanPreviewFoto() {
+            const input = document.getElementById("fotoHpInput");
+            const grid = document.getElementById("previewFotoGrid");
+            grid.innerHTML = "";
+            daftarNamaFoto = [];
+
+            if (!input.files || input.files.length === 0) return;
+
+            Array.from(input.files).forEach((file) => {
+                daftarNamaFoto.push(file.name);
+                const reader = new FileReader();
+                reader.onload = (e) => {
+                    const item = document.createElement("div");
+                    item.className = "preview-item";
+                    item.innerHTML = `<img src="${e.target.result}" alt="${file.name}"><div class="preview-caption">${file.name}</div>`;
+                    grid.appendChild(item);
+                };
+                reader.readAsDataURL(file);
+            });
+        }
+
+        function kirimJualBeliWA() {
+            const namaJb = document.getElementById("namaJb").value.trim() || "Penjual/Pembeli";
+            const jenis = document.getElementById("jenisTransaksi").value;
+            const selectJb = document.getElementById("modelJb");
+            const model = selectJb.options[selectJb.selectedIndex].getAttribute("data-model");
+            const estimasi = selectJb.value;
+            const keterangan = document.getElementById("keteranganPenjual").value.trim();
+            const bersediaWA = document.getElementById("bersediaWA").checked;
+
+            if (!bersediaWA) {
+                alert("Centang terlebih dahulu pernyataan bahwa kamu bersedia menghubungi WhatsApp 087763427271 dan mengirim foto kondisi HP.");
+                return;
+            }
+
+            if (!keterangan) {
+                alert("Mohon isi keterangan kondisi HP terlebih dahulu agar admin bisa menilai kondisinya.");
+                return;
+            }
+
+            const infoFoto = daftarNamaFoto.length > 0
+                ? `${daftarNamaFoto.length} foto dipilih (${daftarNamaFoto.join(", ")}) — akan dilampirkan di chat WA`
+                : "Akan dikirim foto kondisi HP di chat WA";
+
+            const pesan = `Halo Admin SokaRent (Area Banyumas/Banjarnegara/Cilacap), saya bersedia menghubungi WA untuk *${jenis}*:%0A%0A` +
+                          `• *Nama:* ${namaJb}%0A` +
+                          `• *Model:* ${model}%0A` +
+                          `• *Estimasi Acuan:* ${estimasi}%0A` +
+                          `• *Keterangan Kondisi HP:* ${keterangan}%0A` +
+                          `• *Foto Kondisi HP:* ${infoFoto}%0A%0A` +
+                          `Setelah chat terbuka, saya akan langsung kirim foto-foto kondisi HP-nya ya.`;
+
+            alert("Teks keterangan sudah disiapkan ke WhatsApp (087763427271). Setelah jendela WhatsApp terbuka, silakan lampirkan foto kondisi HP yang sudah kamu pilih ke dalam chat.");
+            window.open(`https://wa.me/${NOMOR_WA_SOKARENT}?text=${pesan}`, "_blank");
+        }
+
         function kirimWhatsApp() {
-            const nomorWA = "6287763427271";
             const nama = document.getElementById("nama").value.trim();
             const selectUnit = document.getElementById("unit");
             const namaUnit = selectUnit.options[selectUnit.selectedIndex].getAttribute("data-nama");
@@ -604,19 +903,19 @@
                           `• *Estimasi Total:* ${total}%0A%0A` +
                           `Apakah unit tersedia untuk tanggal dan lokasi tersebut?`;
 
-            window.open(`https://wa.me/${nomorWA}?text=${pesan}`, "_blank");
+            window.open(`https://wa.me/${NOMOR_WA_SOKARENT}?text=${pesan}`, "_blank");
         }
 
         // Konfigurasi PWA (Web App Manifest & Service Worker)
         let deferredPrompt;
         const manifestData = {
-            name: "SokaRent - Sewa iPhone",
+            name: "SokaRent - Sewa & Jual Beli iPhone",
             short_name: "SokaRent",
             start_url: "./",
             display: "standalone",
             background_color: "#f4f6f9",
             theme_color: "#0f172a",
-            description: "Aplikasi web penyewaan iPhone praktis, cepat, dan bisa COD."
+            description: "Sewa & jual beli iPhone area Banyumas, Banjarnegara, Cilacap, dan sekitarnya."
         };
         const manifestBlob = new Blob([JSON.stringify(manifestData)], { type: "application/json" });
         document.getElementById("pwa-manifest").setAttribute("href", URL.createObjectURL(manifestBlob));
