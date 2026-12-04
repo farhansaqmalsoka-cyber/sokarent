@@ -3,11 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SokaRent - Jasa sewa iPhone praktis dan terpercaya untuk konser, liburan, dan konten. Unit terawat, baterai sehat, proses cepat, dan layanan COD area lokal.">
+    <meta name="keywords" content="SokaRent, sewa iphone, rental iphone, sewa iphone purwokerto, sewa iphone cilacap, COD iphone, booking iphone whatsapp">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="SokaRent - Sewa iPhone Praktis & Terpercaya">
+    <meta property="og:description" content="Sewa iPhone untuk konser, liburan, atau bikin konten di SokaRent. Proses cepat, syarat jelas, dan layanan COD.">
+    <meta property="og:type" content="website">
     <meta name="theme-color" content="#0071e3">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="default">
     <meta name="apple-mobile-web-app-title" content="SokaRent">
-    <title>SokaRent - Aplikasi Sewa iPhone</title>
+    <title>SokaRent - Sewa iPhone Praktis, Terpercaya & Bisa COD</title>
     <link id="pwa-manifest" rel="manifest">
     <style>
         * {
@@ -92,7 +98,7 @@
         .hero p {
             font-size: 1.05rem;
             color: #6e6e73;
-            max-width: 600px;
+            max-width: 620px;
             margin: 0 auto 1.6rem;
         }
         .btn-primary {
@@ -168,6 +174,27 @@
             font-weight: 400;
             color: #6e6e73;
         }
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1.2rem;
+            margin-top: 0.5rem;
+        }
+        .info-card {
+            background: #ffffff;
+            border-radius: 18px;
+            padding: 1.5rem;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+        }
+        .info-card h3 {
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+            color: #0071e3;
+        }
+        .info-card p {
+            color: #515154;
+            font-size: 0.94rem;
+        }
         .booking-box {
             background: white;
             border-radius: 18px;
@@ -234,6 +261,7 @@
         <div class="header-right">
             <nav>
                 <a href="#katalog">Unit</a>
+                <a href="#lokasi">Lokasi & COD</a>
                 <a href="#booking">Booking</a>
                 <a href="#syarat">Syarat</a>
             </nav>
@@ -242,9 +270,9 @@
     </header>
 
     <section class="hero">
-        <span class="app-pill">SokaRent Mobile Web App</span>
+        <span class="app-pill">SokaRent • Sewa iPhone & COD Lokal</span>
         <h1>Sewa iPhone Praktis di SokaRent.</h1>
-        <p>Butuh kamera jernih untuk konser, liburan, atau konten? Unit terawat, baterai sehat, dan booking cepat langsung ke WhatsApp.</p>
+        <p>Butuh kamera jernih untuk konser, liburan, atau bikin konten? Unit terawat, baterai sehat, dan proses serah terima mudah lewat COD atau ambil langsung.</p>
         <a href="#katalog" class="btn-primary">Pilih Unit Sekarang</a>
     </section>
 
@@ -289,6 +317,24 @@
         </div>
     </div>
 
+    <div class="container" id="lokasi">
+        <h2 class="section-title">Area Layanan, Lokasi & COD</h2>
+        <div class="info-grid">
+            <div class="info-card">
+                <h3>Area COD & Pengambilan</h3>
+                <p>Melayani COD dan ambil unit di area sekitar <strong>Purwokerto & Cilacap</strong> (bisa disesuaikan saat konfirmasi WhatsApp). Silakan edit teks ini sesuai titik layanan utama SokaRent.</p>
+            </div>
+            <div class="info-card">
+                <h3>Jam Operasional</h3>
+                <p>Senin – Minggu: <strong>08.00 – 21.00 WIB</strong>. Booking di luar jam operasional dapat dijadwalkan terlebih dahulu melalui WhatsApp.</p>
+            </div>
+            <div class="info-card">
+                <h3>Proses Serah Terima</h3>
+                <p>Cek kondisi unit, kamera, dan baterai bersama saat COD/pengambilan, lalu foto serah terima beserta kelengkapan unit.</p>
+            </div>
+        </div>
+    </div>
+
     <div class="container" id="booking">
         <h2 class="section-title">Formulir Pemesanan SokaRent</h2>
         <div class="booking-box">
@@ -302,6 +348,14 @@
                     <option value="150000" data-nama="iPhone 13">iPhone 13 - Rp 150.000/hari</option>
                     <option value="250000" data-nama="iPhone 14 Pro">iPhone 14 Pro - Rp 250.000/hari</option>
                     <option value="350000" data-nama="iPhone 15 Pro Max">iPhone 15 Pro Max - Rp 350.000/hari</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Metode Pengambilan / COD</label>
+                <select id="metodeCod">
+                    <option value="COD Area Layanan SokaRent">COD Area Layanan SokaRent</option>
+                    <option value="Ambil Langsung di Basecamp/Lokasi">Ambil Langsung di Lokasi</option>
+                    <option value="Atur Titik COD via Chat">Atur Titik COD via Chat</option>
                 </select>
             </div>
             <div class="form-group">
@@ -332,7 +386,7 @@
     </div>
 
     <footer>
-        &copy; 2026 SokaRent. All rights reserved.
+        &copy; 2026 SokaRent. Layanan Sewa iPhone & COD Lokal.
     </footer>
 
     <script>
@@ -360,6 +414,7 @@
             const nama = document.getElementById("nama").value.trim();
             const selectUnit = document.getElementById("unit");
             const namaUnit = selectUnit.options[selectUnit.selectedIndex].getAttribute("data-nama");
+            const metodeCod = document.getElementById("metodeCod").value;
             const tanggal = document.getElementById("tanggal").value;
             const durasi = document.getElementById("durasi").value;
             const total = document.getElementById("totalHarga").innerText;
@@ -372,10 +427,11 @@
             const pesan = `Halo Admin SokaRent, saya ingin booking sewa iPhone:%0A%0A` +
                           `• *Nama:* ${nama}%0A` +
                           `• *Unit:* ${namaUnit}%0A` +
+                          `• *Pengambilan/COD:* ${metodeCod}%0A` +
                           `• *Tanggal Mulai:* ${tanggal}%0A` +
                           `• *Durasi:* ${durasi} hari%0A` +
                           `• *Estimasi Total:* ${total}%0A%0A` +
-                          `Apakah unit tersedia untuk tanggal tersebut?`;
+                          `Apakah unit tersedia untuk tanggal dan lokasi tersebut?`;
 
             window.open(`https://wa.me/${nomorWA}?text=${pesan}`, "_blank");
         }
@@ -389,7 +445,7 @@
             display: "standalone",
             background_color: "#f5f5f7",
             theme_color: "#0071e3",
-            description: "Aplikasi web penyewaan iPhone praktis dan cepat."
+            description: "Aplikasi web penyewaan iPhone praktis, cepat, dan bisa COD."
         };
         const manifestBlob = new Blob([JSON.stringify(manifestData)], { type: "application/json" });
         document.getElementById("pwa-manifest").setAttribute("href", URL.createObjectURL(manifestBlob));
